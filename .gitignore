@@ -1,0 +1,18 @@
+# Composer dependencies
+/vendor/
+
+# Environment and local configuration
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
